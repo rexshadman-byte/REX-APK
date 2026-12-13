@@ -3,7 +3,7 @@ package com.rexshadman.vipglory
 object Config {
     // ===== শুধু এই ২টা লাইন বদলাতে হবে =====
     const val OWNER = "rexshadman-byte"   // আপনার GitHub username
-    const val REPO = "REX-VIP-APK"          // আপনার public repository নাম
+    const val REPO = "REX-APK"          // আপনার public repository নাম
     // =======================================
 
     const val BRANCH = "main"
