@@ -713,6 +713,10 @@ class MainActivity : Activity() {
 
     private fun isRunning(): Boolean = Engine.isRunning(this)
 
+    private fun stopScript() {
+        if (Engine.stop(this)) status.text = "Status: Stopping..." else status.text = "Status: Script চলছে না"
+    }
+
     /** Start: script বাছাইয়ের মেনু (একটাই থাকলে সরাসরি চলে)। বাছা ক্রমে এক এক করে চলে। */
     private fun startScript() {
         if (Engine.isRunning(this)) {
