@@ -1,0 +1,90 @@
+name: Build APK
+
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - "release/**"
+      - "**.md"
+      - "**.txt"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      # এই repo-র নামই অ্যাপের Config.kt-তে বসে — হাতে কিছু বদলাতে হয় না
+      - name: Set repo name in Config.kt
+        run: |
+          CFG=app/src/main/java/com/rexshadman/vipglory/Config.kt
+          OWNER="${GITHUB_REPOSITORY%%/*}"
+          REPO="${GITHUB_REPOSITORY##*/}"
+          sed -i "s|const val OWNER = \"[^\"]*\"|const val OWNER = \"$OWNER\"|" "$CFG"
+          sed -i "s|const val REPO = \"[^\"]*\"|const val REPO = \"$REPO\"|" "$CFG"
+          grep -n "OWNER\|REPO" "$CFG"
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: 8.9
+
+      - name: Prepare signing key
+        env:
+          KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
+        run: |
+          if [ -n "$KEYSTORE_BASE64" ]; then
+            echo "$KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/rex.jks"
+            echo "REX_KEYSTORE=$RUNNER_TEMP/rex.jks" >> "$GITHUB_ENV"
+            echo "Using custom keystore"
+          else
+            echo "No KEYSTORE_BASE64 secret — using default debug key"
+          fi
+
+      - name: Build APK
+        env:
+          REX_STORE_PASS: ${{ secrets.KEYSTORE_PASSWORD }}
+          REX_KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
+          REX_KEY_PASS: ${{ secrets.KEY_PASSWORD }}
+        run: |
+          set -o pipefail
+          gradle assembleDebug --stacktrace 2>&1 | tee build.log
+
+      # বিল্ড ভাঙলে ভুলের লাইনগুলো run-এর Summary পাতাতেই দেখা যায় (লগ খুঁজতে হয় না)
+      - name: Show build errors in Summary
+        if: failure()
+        run: |
+          {
+            echo '### ❌ Build error'
+            echo '```'
+            grep -E "^e: |error:|What went wrong" -A4 build.log | head -80 || true
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      # জিপ ছাড়া সরাসরি APK: repo-র Releases পাতা থেকে নামানো যাবে
+      - name: Publish APK to Releases
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          cp app/build/outputs/apk/debug/app-debug.apk REX.apk
+          gh release delete latest --yes --cleanup-tag || true
+          gh release create latest REX.apk --target main --title "REX APK (latest)" --notes "Build #${{ github.run_number }}"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: REX-APK
+          path: app/build/outputs/apk/debug/*.apk
