@@ -3,17 +3,6 @@
   "counter": 6,
   "slots": [
     {
-      "slot": 1,
-      "label": "REX GUEST GEN",
-      "version": 6,
-      "entry": "guest_generator.py",
-      "notes": "UPDATED",
-      "file": "app-slot1-v6.zip",
-      "sha256": "de4269fca60500d5255e357d3646bc6a76f65740e47603e80373ea55c315d4c6",
-      "size": 14986,
-      "published": "2026-12-14 20:00"
-    },
-    {
       "slot": 2,
       "label": "GUILD GLORY",
       "version": 4,
