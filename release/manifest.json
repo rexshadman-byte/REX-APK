@@ -3,17 +3,6 @@
   "counter": 2,
   "slots": [
     {
-      "slot": 1,
-      "label": "REX GLORYRYRYRRYRYRYRYRYRYRYRYRDH ▸ bot",
-      "version": 1,
-      "entry": "REX GLORYRYRYRRYRYRYRYRYRYRYRYRDH\/bot.py",
-      "notes": "NEW UPDATETD",
-      "file": "app-slot1-v1.zip",
-      "sha256": "cc8ef5b330f4e42038d8d915022fe890cdfeeedc0cce6db309b28e0bb8fa7841",
-      "size": 121681,
-      "published": "2026-12-14 08:03"
-    },
-    {
       "slot": 2,
       "label": "REX GLORYRYRYRRYRYRYRYRYRYRYRYRDH ▸ main",
       "version": 2,
