@@ -1,7 +1,18 @@
 {
   "mode": "chain",
-  "counter": 6,
+  "counter": 7,
   "slots": [
+    {
+      "slot": 1,
+      "label": "REX GUEST GEN",
+      "version": 7,
+      "entry": "guest_generatori.py",
+      "notes": "NEW",
+      "file": "app-slot1-v7.zip",
+      "sha256": "c96e9d987af124f075d4a1596a0821b3351731e30785fde31bb0ddb5c339ee90",
+      "size": 14860,
+      "published": "2026-12-14 20:30"
+    },
     {
       "slot": 2,
       "label": "GUILD GLORY",
