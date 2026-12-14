@@ -12,17 +12,6 @@
       "sha256": "c96e9d987af124f075d4a1596a0821b3351731e30785fde31bb0ddb5c339ee90",
       "size": 14860,
       "published": "2026-12-14 20:30"
-    },
-    {
-      "slot": 2,
-      "label": "GUILD GLORY",
-      "version": 4,
-      "entry": "REX VIP CS\/main.py",
-      "notes": "REX GUILD GLORY",
-      "file": "app-slot2-v4.zip",
-      "sha256": "ea7bdaabd0d84ff4f1fa4e374a7d3b0d78e8b370cb06332dd79117c2be827030",
-      "size": 90113,
-      "published": "2026-12-14 19:44"
     }
   ]
 }
