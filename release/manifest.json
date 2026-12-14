@@ -3,17 +3,6 @@
   "counter": 5,
   "slots": [
     {
-      "slot": 1,
-      "label": "GUEST GEN",
-      "version": 5,
-      "entry": "guest_generator.py",
-      "notes": "REX PAPA GUILD GLORY",
-      "file": "app-slot1-v5.zip",
-      "sha256": "17e945eb0cffc0d04e67cbe75ac636673223950f70b2e7adc8440a963a846c08",
-      "size": 14987,
-      "published": "2026-12-14 19:52"
-    },
-    {
       "slot": 2,
       "label": "GUILD GLORY",
       "version": 4,
