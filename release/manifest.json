@@ -1,6 +1,6 @@
 {
   "mode": "chain",
-  "counter": 3,
+  "counter": 4,
   "slots": [
     {
       "slot": 1,
@@ -12,6 +12,17 @@
       "sha256": "e1a0faae31de2e1a562a47dda4eb94e5dcc92bbc7b3afb2a2e78cd6caa86f5c2",
       "size": 14762,
       "published": "2026-12-14 19:39"
+    },
+    {
+      "slot": 2,
+      "label": "GUILD GLORY",
+      "version": 4,
+      "entry": "REX VIP CS\/main.py",
+      "notes": "REX GUILD GLORY",
+      "file": "app-slot2-v4.zip",
+      "sha256": "ea7bdaabd0d84ff4f1fa4e374a7d3b0d78e8b370cb06332dd79117c2be827030",
+      "size": 90113,
+      "published": "2026-12-14 19:44"
     }
   ]
 }
