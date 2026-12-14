@@ -3,17 +3,6 @@
   "counter": 4,
   "slots": [
     {
-      "slot": 1,
-      "label": "GUEST GEN",
-      "version": 3,
-      "entry": "guest_generator.py",
-      "notes": "UPDATE",
-      "file": "app-slot1-v3.zip",
-      "sha256": "e1a0faae31de2e1a562a47dda4eb94e5dcc92bbc7b3afb2a2e78cd6caa86f5c2",
-      "size": 14762,
-      "published": "2026-12-14 19:39"
-    },
-    {
       "slot": 2,
       "label": "GUILD GLORY",
       "version": 4,
