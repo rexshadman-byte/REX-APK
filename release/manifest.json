@@ -1,17 +1,17 @@
 {
   "mode": "pick",
-  "counter": 13,
+  "counter": 14,
   "slots": [
     {
       "slot": 1,
-      "label": "REX GLORY APK\/main.py",
-      "version": 13,
-      "entry": "REX GLORY APK\/main.py",
-      "notes": "REX GLORY",
-      "file": "app-slot1-v13.zip",
-      "sha256": "30a44321e0b120987b4750c4f1e8cbdc2b606d848cd80f99833e1a91c0820a5d",
-      "size": 123609,
-      "published": "2026-12-15 21:44"
+      "label": "REX VIP GLORY",
+      "version": 14,
+      "entry": "REX PAPA GLORY\/main.py",
+      "notes": "REX PAPA GLORY",
+      "file": "app-slot1-v14.zip",
+      "sha256": "e62c1bae537ab6b3b65cce9fe0c7816ae2a9902f921898f7e2810dca002d7c1e",
+      "size": 136276,
+      "published": "2026-12-15 21:54"
     }
   ]
 }
