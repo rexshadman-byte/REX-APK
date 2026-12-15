@@ -1,28 +1,5 @@
 {
   "mode": "chain",
   "counter": 8,
-  "slots": [
-    {
-      "slot": 1,
-      "label": "REX GUEST GEN",
-      "version": 7,
-      "entry": "guest_generatori.py",
-      "notes": "NEW",
-      "file": "app-slot1-v7.zip",
-      "sha256": "c96e9d987af124f075d4a1596a0821b3351731e30785fde31bb0ddb5c339ee90",
-      "size": 14860,
-      "published": "2026-12-14 20:30"
-    },
-    {
-      "slot": 2,
-      "label": "GLORY",
-      "version": 8,
-      "entry": "main.py",
-      "notes": "NEW",
-      "file": "app-slot2-v8.zip",
-      "sha256": "79afb4aac1691c219ba4f6e9630cbdd904b2440d9c5be9ac236e105a58ae0c8e",
-      "size": 100333,
-      "published": "2026-12-14 20:37"
-    }
-  ]
+  "slots": []
 }
