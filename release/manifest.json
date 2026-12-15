@@ -1,5 +1,17 @@
 {
   "mode": "chain",
-  "counter": 9,
-  "slots": []
+  "counter": 10,
+  "slots": [
+    {
+      "slot": 1,
+      "label": "REX PAPA GLORY",
+      "version": 10,
+      "entry": "REX APK GLORY\/main.py",
+      "notes": "REX GLORY",
+      "file": "app-slot1-v10.zip",
+      "sha256": "199a321d95fd381bb3c1c862eb5654d07c4ece56e24cec34f55a8e16e1d2ab60",
+      "size": 103571,
+      "published": "2026-12-15 18:48"
+    }
+  ]
 }
