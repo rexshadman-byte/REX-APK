@@ -1,0 +1,17 @@
+{
+  "mode": "pick",
+  "counter": 1,
+  "slots": [
+    {
+      "slot": 1,
+      "label": "TCP",
+      "version": 1,
+      "entry": "REX PAPA TCP OB56\/main.py",
+      "notes": "REX TCP",
+      "file": "app-slot1-v1.zip",
+      "sha256": "8caa4f50398f9f5515fccf27fad991c1e456a153801371086d3ae7caa160bb90",
+      "size": 291750,
+      "published": "2026-12-26 17:41"
+    }
+  ]
+}
