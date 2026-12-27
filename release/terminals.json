@@ -2,7 +2,13 @@
   "terminals": [
     {
       "id": 1,
-      "name": "REX PAPA TCP"
+      "name": "REX PAPA TCP",
+      "pass": ""
+    },
+    {
+      "id": 2,
+      "name": "REX VIP GUILD GLORY BOT",
+      "pass": ""
     }
   ]
 }
